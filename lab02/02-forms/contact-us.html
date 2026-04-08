@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1>HTML Forms</h1>
+        <img src="images/pattern.jpg" alt="banner image" width="100%" />
+        <a href="index.html">Home</a>
+        <a href="contact-us.html">Contact Us</a>
+    </header>
+    <main>
+        <h2>Contact Us</h2>
+
+        <form>
+            <div>
+                <label for="Full-name">Full name</label>
+                <input id="Full-name" name="Fname" type="text" placeholder="loai Abouelezz" required />
+            </div>
+            <div>
+                <label for="phone-number">Phone number</label>
+                <input id="phone-number" name="phone" type="tel" placeholder="+974 *********" required />
+            </div>
+            <div>
+                <label for="email-address">Email address</label>
+                <input id="email-address" name="email" type="email" placeholder="loai@example.com" required />
+            </div>
+            <div>
+                <label for="gender">Gender</label>
+                <input id="male-gender" name="gender" type="radio" value="male" checked />
+                <label for="male-gender">Male</label>
+                <input id="female-gender" name="gender" type="radio" value="female" />
+                <label for="female-gender">Female</label>
+
+            </div>
+            <div>
+                <label for="date">Date of Birth</label>
+                <input id="date" name="date" type="date" required />
+            </div>
+            <div>
+                <label for="contact">Contact</label>
+                <input id="Phone" name="contact" type="checkbox" value="phone" />
+                <label for="Phone">Phone</label>
+                <input id="Email" name="contact" type="checkbox" value="email" />
+                <label for="Email">Email</label>
+                <input id="SMS" name="contact" type="checkbox" value="SMS" />
+                <label for="SMS">SMS</label>
+            </div>
+            <div>
+                <label for="rating">Rating</label>
+                <select id="rating" name="rating" required>
+                    <option value selected disabled>Select a rating</option>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+            </div>
+            <div><label for="message">Message</label></div>
+            <div> <textarea id="message" name="message" placeholder="Your message here..." required></textarea>
+            </div>
+            <div>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2026 Qatar University</p>
+    </footer>
+</body>
+
+</html>

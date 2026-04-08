@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokémon Midterm</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="page">
+        <header class="page-header">
+            <h1>Pokémon Browser</h1>
+            <p>Random Pokémon cards with expand, favorite, remove, and saved state.</p>
+        </header>
+
+        <section class="controls">
+            <button id="more-btn" class="primary-btn" type="button">More</button>
+            <button id="reset-btn" class="secondary-btn" type="button">Reset Saved Data</button>
+        </section>
+
+        <section id="status" class="status" aria-live="polite"></section>
+
+        <section id="pokemon-grid" class="pokemon-grid" aria-label="Pokémon cards"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
